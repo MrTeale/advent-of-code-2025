@@ -1,0 +1,9 @@
+# Advent of Code input files (don't share publicly per AoC rules)
+inputs/*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
